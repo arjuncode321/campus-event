@@ -264,3 +264,48 @@ footer{border-top:1px solid var(--line);margin-top:45px;padding:20px 0;color:#92
     .mini-art{width:60px;height:60px}
     .my-event-row>.small-link{padding:7px;font-size:9px}
     footer{gap:10px;flex-wrap:wrap}}
+
+/* Event image section */
+.event-art.event-image {
+    position: relative;
+    height: 190px;
+    overflow: hidden;
+    display: flex;
+    align-items: flex-end;
+    padding: 20px;
+    background: #dce9ff;
+}
+
+/* Event photograph */
+.event-image img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+/* Dark gradient for readable title */
+.event-image-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.75),
+        transparent 75%
+    );
+}
+
+/* Event title over image */
+.event-image strong {
+    position: relative;
+    z-index: 2;
+    color: white;
+    font-size: 20px;
+}
+
+/* Image hover effect */
+.event-card:hover .event-image img {
+    transform: scale(1.07);
+}
