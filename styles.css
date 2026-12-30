@@ -309,3 +309,42 @@ footer{border-top:1px solid var(--line);margin-top:45px;padding:20px 0;color:#92
 .event-card:hover .event-image img {
     transform: scale(1.07);
 }
+
+/* EVENTRA QR TICKET */
+
+.ticket-panel {
+    margin: 25px 0;
+    padding: 25px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    text-align: center;
+}
+
+.ticket-panel h2 {
+    margin-bottom: 20px;
+    color: #172554;
+}
+
+#ticket-qr {
+    display: flex;
+    justify-content: center;
+    margin: 20px auto;
+}
+
+#ticket-qr img {
+    padding: 10px;
+    background: white;
+    border: 1px solid #e5e7eb;
+}
+
+.ticket-information {
+    margin-top: 20px;
+    line-height: 1.8;
+    color: #334155;
+}
+
+.ticket-information p {
+    margin: 5px 0;
+}
+
